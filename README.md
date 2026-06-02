@@ -100,21 +100,25 @@ Synapse/
 
 ## UI Preview
 
-### Home Screen
-
-![Home Screen](assets/screenshots/home-screen.png)
-
 ### Echo Assistant
 
-![Echo Assistant](assets/screenshots/echo-chatbot.png)
+![Echo Assistant](assets/screenshots/Echo.jpg)
 
 ### Dashboard
 
-![Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](assets/screenshots/Dashboard.jpg)
 
 ### Emotion Analysis
 
-![Emotion Analysis](assets/screenshots/emotion-analysis.png)
+![Emotion Analysis](assets/screenshots/Emotional_Interpreter.jpg)
+
+### Insights & Patterns
+
+![Insights & Patterns](assets/screenshots/Insights&Patterns.jpg)
+
+### Weekly Mood
+
+![Weekly Mood](assets/screenshots/Weekly_Mood.jpg)
 
 ---
 
