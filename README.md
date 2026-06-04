@@ -1,36 +1,190 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Synapse
 
-## Getting Started
+Synapse is an AI-powered mental wellness platform developed during a hackathon to help users better understand emotions, overthinking patterns, stress, and emotional well-being through intelligent interaction and self-reflection.
 
-First, run the development server:
+The platform combines emotional insights, conversational support, journaling, mood analysis, and wellness recommendations to create a supportive digital environment for mental well-being.
+
+Unlike traditional wellness platforms, Synapse focuses on emotional understanding and personalized support by helping users reflect on thoughts, recognize emotional patterns, and receive guidance in a more interactive and accessible way.
+
+---
+
+## Problem Statement
+
+Mental health challenges such as stress, anxiety, emotional confusion, and overthinking affect many individuals daily. Access to immediate emotional support and self-reflection tools is often limited or inconsistent.
+
+Synapse was designed to create a safe and accessible digital space where users can better understand emotions, reflect on their thoughts, and receive meaningful emotional insights and recommendations.
+
+---
+
+## Project Objective
+
+The primary objective of Synapse is to:
+
+* Help users understand emotional patterns
+* Detect overthinking and emotional distress indicators
+* Provide conversational emotional assistance through **Echo**
+* Encourage self-reflection and emotional journaling
+* Promote mental wellness using personalized recommendations
+* Make emotional support more accessible and interactive
+
+---
+
+## Key Features
+
+* AI-powered emotional assistant (**Echo**)
+* Emotion and mood analysis
+* Overthinking pattern detection
+* Personalized emotional insights
+* Wellness recommendations and guidance
+* Self-reflection and journaling support
+* Interactive dashboard for emotional tracking
+* Modern and responsive user interface
+
+---
+
+## How Synapse Works
+
+```text
+User Interaction
+       │
+       ▼
+ Emotional Input / Journal Entry
+       │
+       ▼
+ Emotion Analysis Engine
+       │
+ ┌─────┴───────────┐
+ ▼                 ▼
+Overthinking     Mood Analysis
+Detection
+ └─────┬───────────┘
+       ▼
+ Personalized Insights
+       │
+       ▼
+ Echo Assistant Support
+       │
+       ▼
+ Wellness Recommendations
+```
+
+---
+
+## Tech Stack
+
+* Next.js
+* React.js
+* TypeScript
+* Tailwind CSS
+* AI-powered conversational logic
+
+---
+
+## Project Structure
+
+```text
+Synapse/
+│── assets/
+│   ├── screenshots/
+│   ├── diagrams/
+│
+│── presentation/
+│
+│── app/
+│── components/
+│── public/
+│── README.md
+```
+
+---
+
+## UI Preview
+
+### Echo Assistant
+
+![Echo Assistant](assets/screenshots/Echo.jpg)
+
+### Dashboard
+
+![Dashboard](assets/screenshots/Dashboard.jpg)
+
+### Emotion Analysis
+
+![Emotion Analysis](assets/screenshots/Emotional_Interpreter.jpg)
+
+### Insights & Patterns
+
+![Insights & Patterns](assets/screenshots/Insights&Patterns.jpg)
+
+### Weekly Mood
+
+![Weekly Mood](assets/screenshots/Weekly_Mood.jpg)
+
+---
+
+## Presentation
+
+Hackathon presentation:
+
+`presentation/HACKRUX.pdf`
+
+---
+
+## Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/rathoremahee21/Synapse-mental-heath-app.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+* Better emotional personalization
+* AI-powered predictive mental wellness insights
+* Improved emotional analytics and tracking
+* Community support features
+* Cross-platform deployment
+* Smarter recommendation systems
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Learning Outcomes
 
-## Deploy on Vercel
+Through this project, we explored:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+* Building AI-assisted wellness systems
+* Product development during a hackathon
+* Frontend development using Next.js and TypeScript
+* User-centered design for emotional well-being
+* Rapid prototyping and team collaboration
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Team
+
+Built during a Hackathon by **Team Synapse**.
+
+**Anushka Lal**
+**Mahee Singh Rathore**
+**Suyash Gupta**
